@@ -30,7 +30,7 @@ I'm a fresh IT graduate from **STI College Legazpi** interested in web developme
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel)](https://paulobalaguer.vercel.app/)
 
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook)](mailto:paulobalaguer.n@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook)](mailto:paulobalaguer@outlook.com)
 
 ---
 
