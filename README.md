@@ -22,15 +22,15 @@ I'm a fresh IT graduate from **STI College Legazpi** interested in web developme
 
 - [Leo Mejillano Salon Management System](https://leo-mejillano-salon.site/)
 - Bakery Management System
-- [Personal Portfolio](https://portfolio-paulobalaguer.vercel.app/)
+- [Personal Portfolio](https://paulobalaguer.vercel.app/)
 
 ---
 
 ### 📫 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel)](https://portfolio-paulobalaguer.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel)](https://paulobalaguer.vercel.app/)
 
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook)](mailto:paulobalaguer@outlook.com)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook)](mailto:paulobalaguer.n@gmail.com)
 
 ---
 
